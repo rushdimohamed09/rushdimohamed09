@@ -19,7 +19,7 @@ MBA with Distinction. BSc First Class Computing.
 ## 🚀 Flagship Independent Project
 **Multi-Tenant Real Estate SaaS Platform**
 *Production-grade · Live client deployments · Active development*
-🔗 [View Demo](https://demo-realestate.engagelyt.com)
+
 
 Independently architected and leading development of a multi-tenant
 real estate SaaS platform across 3 active repos (4th in progress):
