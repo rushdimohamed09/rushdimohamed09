@@ -16,12 +16,6 @@ For an earlier system at work, I redesigned the setup and cut cloud costs by 80â
 **Reports slowed the live system**<br>
 Moved reporting off the main database, with data refreshed every 5 minutes.
 
-## Also built independently
-
-**Travel marketplace (live):** travellers find places to stay and eat. Anyone can suggest a place, and owners can manage their listings from their own dashboard. Built with Next.js and Laravel.
-
-**Multi-tenant web platform:** role-based access, an AI chatbot connected to its database, and maps and social media integrations.
-
 ## Tools
 
 **Voice:** Asterisk, SIP, IVR, WebRTC
