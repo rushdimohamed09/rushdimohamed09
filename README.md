@@ -1,74 +1,37 @@
-# Rushdi Mohamed
-### Software Engineer & Technical Lead | Doha, Qatar
+# I connect phone systems, business software and the cloud
 
-Full-stack engineer with 5+ years delivering production systems across
-real estate, VoIP/telephony, IoT, and cloud infrastructure in GCC and South Asia.
-MBA with Distinction. BSc First Class Computing.
+So teams stop losing calls, data and money. Solutions & Integration Engineer in Doha, with 5+ years building systems people use every day.
 
----
+## Problems I've solved
 
-## 💥 What I've Actually Delivered
-- ☁️ Reduced cloud/VPS infrastructure costs by **80–84%** through architecture redesign
-- 📞 Architected a SIP/VoIP call center platform with CRM + IVR integration → **~40% opex reduction**
-- ⚡ Designed near real-time reporting with **5-minute refresh cycles** to offload production DB
-- 🔄 Implemented GitHub Actions CI/CD for automated staging deployment
-- 🛡️ Built automated backup workflows with compression + cloud upload integration
+**Missed calls went unnoticed**<br>
+Built real-time SMS alerts, so staff know at once and can call back.
 
----
+**Calls across three call centres were hard to trace**<br>
+At work, I built a CRM that brings their calls together. With click-to-call, it rings the agent's mobile, then the customer, so outgoing calls are traced and recorded too.
 
-## 🚀 Flagship Independent Project
-**Multi-Tenant Real Estate SaaS Platform**
-*Production-grade · Live client deployments · Active development*
+**Servers cost too much**<br>
+For an earlier system at work, I redesigned the setup and cut cloud costs by 80–84%.
 
+**Reports slowed the live system**<br>
+Moved reporting off the main database, with data refreshed every 5 minutes.
 
-Independently architected and leading development of a multi-tenant
-real estate SaaS platform across 3 active repos (4th in progress):
+## Also built independently
 
-**Architecture**
-- Single admin portal with per-domain multi-tenancy isolation
-- Agency management with tenant-controlled team & listing permissions
-- RBAC across admin, agency, and public-facing layers
-- Modular design — modules sellable independently (CRM first)
-- Pipeline: Finance · Lease Management · Procurement modules
+**Multi-tenant web platform:** role-based access, an AI chatbot connected to its database, and maps and social media integrations.
 
-**Integrations**
-- 🤖 AI agents (GPT + Claude) — DB-connected chatbot with configurable restrictions
-- ☁️ AWS S3 + SES · Cloudflare · Google GSC + Search Indexing API
-- 📱 Meta connector (posting + analytics) · Google Maps API
-- 💳 Ad management system · Cross-tenant listing publishing
+## Tools
 
-**Frontend**
-- PWA support · Light/Dark mode · Currency selector
-- SEO-optimized · OG tags · Multilevel nav · Configurable CTAs
-- Image optimization · Radius/proximity-based property filtering
-- Precise listing positioning control
+**Voice:** Asterisk, SIP, IVR, WebRTC
 
-**Stack:** Laravel · React · Vue.js · AWS · MySQL · Cloudflare ·
-GPT/Claude APIs · Meta API · Google APIs
+**Code:** PHP/Laravel, React, Vue.js, Node.js, Python, Java
 
----
+**Cloud:** AWS, Docker, GitHub Actions, Linux, Nginx
 
-## 🔧 Stack
-**Languages:** PHP/Laravel · JavaScript (React · Vue.js · Node.js) · Python · Java
-**Cloud:** AWS (EC2 · S3 · RDS · CloudFront · CloudWatch) · DigitalOcean · Linux · Nginx
-**DevOps:** Docker · Git · GitHub Actions · CI/CD · Grafana
-**Comms:** VoIP/SIP · Asterisk PBX
-**Databases:** MySQL · PostgreSQL · H2
+**Data and AI:** MySQL, PostgreSQL, Claude and OpenAI APIs
 
----
+## Talk to me
 
-## 🏗️ Selected Enterprise Projects
-**SIP Call Center Platform** — VoIP/SIP architecture, CRM integration,
-IVR routing, call flow automation, operational reporting
+Need a phone system connected to your CRM? [LinkedIn](https://linkedin.com/in/rushdimohamed09) or [rushdimohamed09@gmail.com](mailto:rushdimohamed09@gmail.com)
 
-**Enterprise PMS Implementation** — Technical evaluation, vendor
-coordination, workflow mapping, integration planning
-
-**Near Real-Time Reporting Architecture** — Scheduled refresh pipeline
-reducing production DB load across business analytics
-
----
-
-## 📬 Connect
-- 💼 [LinkedIn](https://linkedin.com/in/rushdimohamed09)
-- 📧 rushdimohamed09@gmail.com
+MBA with Distinction. BSc (Hons) Computing, First Class.
